@@ -15,3 +15,8 @@ Samuel Jackson Grim proposed a permission-based successor inspired by AGPL-3.0, 
 
 ## Workflow
 Read upstream LICENSE before changing scope. Record rationale and source for each revision; keep explicit user decisions separate from proposed defaults. Do not replace LICENSE, change the upstream project, or submit a pull request until the maintainer chooses to do so. Use the development branch for proposed changes. No personal contact details should be added without the rights holder's permission.
+
+## Upstream review (2026-12-23)
+- UPSTREAM-PR-REVIEW.md: 38 returned upstream PRs screened, with selected patches and discussions inspected; provenance and adoption/defer/reject recommendations.
+- CONSENT-AND-ENFORCEMENT-RESEARCH.md: prioritized requirements and extra acceptance scenarios; includes work-scoped consent versus corporate-only policy choice for Samuel.
+These are research records, not approved changes to the draft license.
