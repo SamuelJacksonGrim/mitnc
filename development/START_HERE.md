@@ -20,3 +20,6 @@ Read upstream LICENSE before changing scope. Record rationale and source for eac
 - UPSTREAM-PR-REVIEW.md: 38 returned upstream PRs screened, with selected patches and discussions inspected; provenance and adoption/defer/reject recommendations.
 - CONSENT-AND-ENFORCEMENT-RESEARCH.md: prioritized requirements and extra acceptance scenarios; includes work-scoped consent versus corporate-only policy choice for Samuel.
 These are research records, not approved changes to the draft license.
+
+## Layered notice and assent (2026-12-23)
+- NOTICE-AND-ASSENT-RESEARCH.md: extraction from Samuel's Gemini discussion; prominent README, per-file notice, actual notice, scoped affirmative authorization, versioned evidence, 13 scenarios, and legal verification queue. Source claims remain unverified; no operative terms changed.
