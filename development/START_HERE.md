@@ -23,3 +23,6 @@ These are research records, not approved changes to the draft license.
 
 ## Layered notice and assent (2026-12-23)
 - NOTICE-AND-ASSENT-RESEARCH.md: extraction from Samuel's Gemini discussion; prominent README, per-file notice, actual notice, scoped affirmative authorization, versioned evidence, 13 scenarios, and legal verification queue. Source claims remain unverified; no operative terms changed.
+
+## Maintainer architecture clarification (2026-12-23)
+One comprehensive operative license is the goal. README, covered-file headers, agent notices and other deployment mechanisms are implementations of provisions in that license, not a collection of separate legal instruments. License length is not a constraint. See updated DESIGN.md and NOTICE-AND-ASSENT-RESEARCH.md.
